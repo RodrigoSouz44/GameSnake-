@@ -1,0 +1,61 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+
+# Visual Studio cache
+.vs/
+
+# Rider cache
+.idea/
+*.sln.iml
+
+# Auto-generated project files
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Crash logs
+sysinfo.txt
+
+# Build artifacts
+*.apk
+*.aab
+*.unitypackage
+
+# Unity cache
+*.log
+*.stackdump
+
+# Ignore meta files only if you know what you're doing (recommended to KEEP THEM)
+# *.meta
+
+# Collaborate & Plastic SCM
+.collab/
+.plastic/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VSCode
+.vscode/
